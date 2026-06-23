@@ -1,0 +1,23 @@
+.container{
+    width: 1440px;
+    margin: 0 auto;
+    background-color: pink;
+    color:purple;
+}
+ header{
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+ }
+  header ul{
+     display: flex;
+     gap: 20px;
+     list-style: none;
+  }
+   img{
+    margin: 100px;
+    border: 6px solid red;
+   }
+   
+   
